@@ -14,7 +14,6 @@ Desarrollo apps nativas para el ecosistema Apple, con especial atención a la ar
 - 🛠 Trabajo siempre con las últimas herramientas: **Xcode 27.3**
 - 🎓 Graduado en el **Swift Developer Program 2025** de Apple Coding Academy
 - 🏗 Cuido la arquitectura: diseño orientado a protocolos, concurrencia estricta y código testeable
-- 🖥 También programo **Swift en servidor con Vapor**, así que puedo construir tanto la app como su backend
 - 💧 Conocimiento del sector del agua y el riego (más de 10 años de experiencia)
 - 🌍 Mejorando mi inglés técnico y conversacional
 
@@ -27,8 +26,8 @@ Desarrollo apps nativas para el ecosistema Apple, con especial atención a la ar
 | **Lenguajes** | Swift 6.4, SQL |
 | **Interfaz** | SwiftUI, Observation, Swift Charts, Liquid Glass |
 | **Concurrencia** | Concurrencia estricta de Swift 6, async/await, actores |
-| **Integración con el sistema** | App Intents, Siri, Foundation Models, Vision |
-| **Datos y backend** | SwiftData (esquemas versionados y migraciones), iCloud, importación CSV/JSON, APIs REST, Supabase (Row-Level Security), Vapor, Leaf |
+| **Integración con el sistema** | App Intents, Siri |
+| **Datos y backend** | SwiftData (esquemas versionados y migraciones), iCloud, importación CSV/JSON, APIs REST, Supabase (Row-Level Security) |
 | **Calidad** | Swift Testing, UI tests con XCTest, TDD, Swift Package Manager, arquitectura modular, Instruments |
 | **Herramientas** | Xcode 27.3, Git y GitHub |
 
@@ -74,8 +73,7 @@ App multiplataforma (iPhone, iPad y Mac) para una comunidad de regantes:
 ## 📈 En qué estoy trabajando
 
 - 🚀 Preparando mis primeras apps para publicarlas en la App Store
-- 🌐 Construyendo mi web personal **íntegramente en Swift** con Vapor y Leaf
-- 🧠 Explorando la IA en el dispositivo con el framework Foundation Models de Apple
+- 🌐 Planificando mi web personal **íntegramente en Swift**, con Vapor en el servidor
 
 ---
 
